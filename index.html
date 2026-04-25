@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaishnavi S | Portfolio</title>
+    <!-- Use FontAwesome for simple Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <!-- Navigation Menu (Pill Links matching template) -->
+    <nav>
+        <div class="nav-content">
+            <div class="logo">
+                <i class="fas fa-eye" style="font-size: 1rem;"></i> VAISHNAVI SURESHBABU
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="pill-link active">Home</a>
+                <a href="#about" class="pill-link">About</a>
+                <a href="#skills" class="pill-link">Skills</a>
+                <a href="#projects" class="pill-link">Projects</a>
+                <a href="#contact" class="pill-link">Contact</a>
+                <button id="theme-toggle" aria-label="Toggle Dark/Light Mode" style="background:transparent; border:none; color:var(--text-color); margin-left: 15px; font-size:1.2rem; cursor:pointer;"><i class="fas fa-sun"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SECTION 1: HERO (Haru Graphic Designer Layout) -->
+    <section id="home" class="hero-section container">
+        <!-- Holographic 3D Object Rendering Overlay (Generated AI Assets) -->
+        <div class="floating-geometry geo-1" data-tilt data-tilt-max="20" data-tilt-speed="400">
+            <img src="assets/holo_cube.png" alt="Holographic 3D Cube" class="geo-img">
+        </div>
+        
+        <div class="hero-text-block">
+            
+            <div class="outline-text">I'M VAISHNAVI</div>
+            <div class="solid-text">AI & ML</div>
+            <!-- The targeted reticles bounding box -->
+            <div class="solid-text targeted">ENGINEER</div>
+
+            <div class="hero-quote-block">
+                <p>“Stay hungry, stay foolish.”<br>— Steve Jobs</p>
+                
+                <div style="margin-top: 10px;">
+                    <a href="#projects" class="holo-btn">Get Started &nbsp;&nbsp;&nbsp;⟶</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 2: ABOUT -->
+    <section id="about" class="container">
+        <div class="about-grid">
+            <div class="about-text">
+                <h2 class="section-title">About Me</h2>
+                <p>I’m a Computer Science student specializing in Artificial Intelligence and Machine Learning, with a strong interest in building systems that are not just functional, but reliable and meaningful.</p>
+                <p>I’m drawn to problems that sit at the intersection of software and intelligence—where data, logic, and real-world impact come together. Through my work in backend development and machine learning projects, I’ve learned to think beyond implementation: to consider how systems handle uncertainty, scale with use, and remain consistent under real conditions.</p>
+                <p>What defines me most is how I approach learning. I don’t just aim to complete tasks—I try to understand the “why” behind them. I enjoy breaking down complex problems, experimenting, and refining solutions step by step.</p>
+                <br>
+                <div style="border-left: 3px solid #a855f7; padding-left: 15px; margin-bottom: 20px;">
+                    <p style="font-style: italic; color: #fff;">“What I cannot create, I do not understand.”<br>— Richard Feynman</p>
+                </div>
+                <p>That idea resonates deeply with me. I strive to learn by building, to understand by doing, and to grow by continuously challenging myself to create product-focused technical solutions.</p>
+            </div>
+
+            <div class="about-image" data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.2">
+                <!-- Using Holographic Neon Gradient Border Wrapper via CSS -->
+                <img src="assets/media__1777100685392.png" alt="Vaishnavi S Profile">
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: SKILLS -->
+    <section id="skills" class="container">
+        <h2 class="section-title" style="margin-bottom: 30px;">Core Skills</h2>
+        <div class="holo-skills-list">
+            <span class="holo-skill">Python</span>
+            <span class="holo-skill">Machine Learning</span>
+            <span class="holo-skill">Artificial Intelligence</span>
+            <span class="holo-skill">Backend Development</span>
+            <span class="holo-skill">FastAPI</span>
+            <span class="holo-skill">JavaScript / TypeScript</span>
+            <span class="holo-skill">Scikit-Learn</span>
+            <span class="holo-skill">Data Science</span>
+            <span class="holo-skill">MySQL</span>
+            <span class="holo-skill">Git Version Control</span>
+        </div>
+    </section>
+
+    <!-- SECTION 4: PROJECTS -->
+    <section id="projects" class="container">
+        <h2 class="section-title">Projects</h2>
+        
+        <div class="glass-grid">
+            <!-- Project 1 -->
+            <div class="holo-card" data-tilt data-tilt-max="10" data-tilt-speed="400">
+                <span class="tech-tag"><i class="fas fa-brain"></i> ML PREDICTION</span>
+                <h3>CKD-CI</h3>
+                <p>Machine learning frameworks applied to predict and analyze Chronic Kidney Disease.</p>
+                <a href="https://github.com/vaishnavisureshbabu010905/CKD-CI" class="view-btn" target="_blank">View Details .</a>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="holo-card" data-tilt data-tilt-max="10" data-tilt-speed="400">
+                <span class="tech-tag"><i class="fas fa-shopping-cart"></i> E-COMMERCE</span>
+                <h3>e-com</h3>
+                <p>An e-commerce portal demonstrating solid frontend structuring capabilities and shopping flows.</p>
+                <a href="https://github.com/vaishnavisureshbabu010905/e-com" class="view-btn" target="_blank">View Details .</a>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="holo-card" data-tilt data-tilt-max="10" data-tilt-speed="400">
+                <span class="tech-tag"><i class="fas fa-leaf"></i> AI APPLICATION</span>
+                <h3>smart-krishi-app</h3>
+                <p>AI-powered system to assist agricultural farmers with intelligent crop recommendations.</p>
+                <a href="https://github.com/vaishnavisureshbabu010905/smart-krishi-app" class="view-btn" target="_blank">View Details .</a>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="holo-card" data-tilt data-tilt-max="10" data-tilt-speed="400">
+                <span class="tech-tag"><i class="fas fa-globe"></i> WEB APP</span>
+                <h3>SAHARA-DESSERT</h3>
+                <p>Full web application interface designed for an online dessert shop.</p>
+                <a href="https://github.com/vaishnavisureshbabu010905/SAHARA-DESSERT" class="view-btn" target="_blank">View Details .</a>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="holo-card" data-tilt data-tilt-max="10" data-tilt-speed="400">
+                <span class="tech-tag"><i class="fas fa-server"></i> FULL-STACK</span>
+                <h3>VAMS-VERSION-3-</h3>
+                <p>Comprehensive application utilized for version management and dynamic tracking operations.</p>
+                <a href="https://github.com/vaishnavisureshbabu010905/VAMS-VERSION-3-" class="view-btn" target="_blank">View Details .</a>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="holo-card" data-tilt data-tilt-max="10" data-tilt-speed="400">
+                <span class="tech-tag"><i class="fas fa-shield-alt"></i> DATA SEC</span>
+                <h3>UPI-FRAUD-GUARD-</h3>
+                <p>Engineered machine learning systems detecting fraudulent UPI transaction anomalies securely.</p>
+                <a href="https://github.com/vaishnavisureshbabu010905/UPI-FRAUD-GUARD-" class="view-btn" target="_blank">View Details .</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: ACHIEVEMENTS -->
+    <section id="achievements" class="container">
+        <h2 class="section-title">Achievements</h2>
+        
+        <div class="glass-grid">
+            <div class="holo-card" data-tilt data-tilt-max="10" data-tilt-speed="400">
+                <img src="assets/media__1777101645088.png" alt="CIT Group Certificate" class="card-img-top">
+                <span class="tech-tag">HACKATHON</span>
+                <h3>Smart India Hackathon Finalist</h3>
+                <p>Participated in high-level coding challenges and won project presentations amongst talented peer groups.</p>
+            </div>
+
+            <div class="holo-card" data-tilt data-tilt-max="10" data-tilt-speed="400">
+                <img src="assets/media__1777101626040.jpg" alt="MC Podium" class="card-img-top">
+                <span class="tech-tag">PUBLIC SPEAKING</span>
+                <h3>Event Coordination</h3>
+                <p>Effectively hosted technical presentations, demonstrating strong communication and leadership skills.</p>
+            </div>
+
+            <div class="holo-card" data-tilt data-tilt-max="10" data-tilt-speed="400">
+                <img src="assets/media__1777101635406.jpg" alt="Navonmesha Newspaper" class="card-img-top">
+                <span class="tech-tag">LEADERSHIP</span>
+                <h3>ArrowDev Content Head</h3>
+                <p>Organized technical events featured in local news, focusing on community building and strategic content.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: CONTACT -->
+    <section id="contact" class="container">
+        <h2 class="section-title">Contact</h2>
+        
+        <div class="glass-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); margin-top: 20px;">
+            <div class="holo-card" style="text-align: center;" data-tilt data-tilt-max="15">
+                <i class="fas fa-envelope" style="font-size: 2.5rem; margin-bottom: 15px; color: #a855f7;"></i>
+                <h3 style="font-size: 1.2rem;">Email</h3>
+                <a href="mailto:vaishnavisureshbabu010905@gmail.com" style="color: var(--text-color);">vaishnavisureshbabu010905@gmail.com</a>
+            </div>
+
+            <div class="holo-card" style="text-align: center;" data-tilt data-tilt-max="15">
+                <i class="fas fa-phone-alt" style="font-size: 2.5rem; margin-bottom: 15px; color: #ec4899;"></i>
+                <h3 style="font-size: 1.2rem;">Phone</h3>
+                <a href="tel:9994356716" style="color: var(--text-color);">99943 56716</a>
+            </div>
+
+            <div class="holo-card" style="text-align: center;" data-tilt data-tilt-max="15">
+                <i class="fab fa-linkedin" style="font-size: 2.5rem; margin-bottom: 15px; color: #6366f1;"></i>
+                <h3 style="font-size: 1.2rem;">LinkedIn</h3>
+                <a href="https://www.linkedin.com/in/vaishnavi-suresh-babu-714330378" target="_blank" style="color: var(--text-color);">Connect with me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vanilla Tilt Logic -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+
+    <!-- Theme Toggle Logic -->
+    <script>
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const icon = themeToggleBtn.querySelector('i');
+
+        if (localStorage.getItem('theme') === 'light') {
+            document.body.classList.add('light-theme');
+            icon.classList.remove('fa-sun');
+            icon.classList.add('fa-moon');
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            document.body.classList.toggle('light-theme');
+            if (document.body.classList.contains('light-theme')) {
+                localStorage.setItem('theme', 'light');
+                icon.classList.remove('fa-sun');
+                icon.classList.add('fa-moon');
+            } else {
+                localStorage.setItem('theme', 'dark');
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+            }
+        });
+    </script>
+</body>
+</html>
